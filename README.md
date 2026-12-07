@@ -39,4 +39,4 @@ Scraper diário -> catálogo e embeddings
 - **Reescrita da v1:** saiu de Windmill + Supabase para uma base versionada e testável.
 
 ## Status
-Em desenvolvimento.
+Em produção.
